@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hoạt động</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #c5e3e3 0%, #d4e6f1 100%);
+}
+/* THANK YOU / FOOTER */
+
+.thanks{
+    margin-top:80px;
+    padding:45px 20px;
+    text-align:center;
+
+    /* nền cùng tông với background trang */
+    background:linear-gradient(135deg,#e6f4f7,#edf5fb);
+
+    color:#2c5d75;
+
+    font-size:17px;
+    line-height:1.8;
+
+    border-top:1px solid #cfe3ec;
+
+    box-shadow:0 -4px 12px rgba(0,0,0,0.06);
+}
+
+.thanks p{
+    max-width:760px;
+    margin:auto;
+
+    font-style:italic;
+    letter-spacing:0.4px;
+    font-weight:500;
+}
+
+.thanks span{
+    color:#0077b6;
+    font-weight:600;
+}
+
+/* NAV */
+
+nav{
+    position:absolute;
+    top:20px;
+    right:40px;
+}
+
+nav a{
+    text-decoration:none;
+    margin-left:25px;
+    font-size:18px;
+    color:#2c3e50;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#0077b6;
+}
+/* TITLE */
+
+/* HEADER TITLE */
+
+/* TITLE */
+
+h1{
+    text-align:center;
+    font-size:42px;
+    font-weight:700;
+    color:#2c7a7a;
+
+    margin-top:90px;
+    margin-bottom:40px;
+
+    letter-spacing:2px;
+    text-shadow:3px 3px 0 rgba(255,127,95,0.25);
+}
+
+
+/* GRID */
+
+.container{
+width:85%;
+margin:auto;
+margin-top:50px;
+
+display:grid;
+grid-template-columns:repeat(2,1fr);
+grid-template-rows:280px 280px;
+gap:30px;
+}
+
+/* BOX */
+
+.box{
+position:relative;
+border-radius:20px;
+overflow:hidden;
+cursor:pointer;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.box:hover{
+transform:translateY(-8px);
+}
+
+/* IMAGE */
+
+.box img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.6s;
+}
+
+.box:hover img{
+transform:scale(1.1);
+}
+
+/* OVERLAY */
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(to top,rgba(0,0,0,0.6),transparent);
+}
+
+/* TEXT */
+
+.text{
+position:absolute;
+bottom:20px;
+left:20px;
+color:white;
+}
+
+.text h3{
+margin:0;
+font-size:24px;
+}
+
+.text p{
+margin-top:5px;
+font-size:14px;
+}
+
+/* CLICK ZOOM */
+
+.box:active{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) scale(1.2);
+width:80%;
+height:80%;
+z-index:999;
+}
+
+</style>
+</head>
+
+<body>
+<h1>📸 Hoạt động của nhóm</h1>
+<nav>
+<a href="index.html">Trang chủ</a>
+<a href="thanhvien.html">Thành viên</a>
+</nav>
+<div class="container">
+
+<div class="box">
+<img src="anh/hoctap.jpg">
+<div class="overlay"></div>
+<div class="text">
+<h3>📚 Học tập</h3>
+<p>​Hành trình vạn dặm bắt đầu từ những bước chân nhỏ bé.</p>
+</div>
+</div>
+
+<div class="box">
+<img src="anh/kiyeu.jpg">
+<div class="overlay"></div>
+<div class="text">
+<h3>🎓 Kỉ yếu</h3>
+<p>Gói ghém một chút nắng sân vận động vào tấm hình mang tên 'Thanh Xuân'.</p>
+</div>
+</div>
+
+<div class="box">
+<img src="anh/anuong.jpg">
+<div class="overlay"></div>
+<div class="text">
+<h3>🍽️ Ăn uống</h3>
+<p>Thanh xuân không phải là những trang sách khô khan, mà là những bữa cơm đầy tiếng cười như thế này.</p>
+</div>
+</div>
+
+<div class="box">
+<img src="anh/vuichoi.jpg  ">
+<div class="overlay"></div>
+<div class="text">
+<h3>🎮 Vui chơi</h3>
+<p>​Gấp lại trang sách, mở ra những nụ cười. Đó mới là cách chúng mình tận hưởng tuổi trẻ.</p>
+</div>
+</div>
+
+</div>
+<footer class="thanks">
+<p>
+✨ Cảm ơn thầy cô và các bạn đã ghé thăm website của nhóm chúng em.  
+Chúc mọi người luôn vui vẻ và hy vọng những kỷ niệm tuổi học trò tại đây  
+sẽ mãi là những khoảnh khắc đáng nhớ. ✨
+</p>
+</footer>
+</body>
+</html>
